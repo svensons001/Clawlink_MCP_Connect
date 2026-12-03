@@ -1,0 +1,32 @@
+{
+  "name": "clawlink-mcp-connect",
+  "version": "0.1.0",
+  "private": true,
+  "description": "OpenClaw MCP adapter for the local ClawClip Core task API",
+  "type": "module",
+  "files": [
+    "server.mjs",
+    "index.mjs",
+    "openclaw.plugin.json",
+    "README.md"
+  ],
+  "openclaw": {
+    "extensions": [
+      "./index.mjs"
+    ],
+    "compat": {
+      "pluginApi": "2026.11.5",
+      "minGatewayVersion": "2026.11.5"
+    },
+    "build": {
+      "openclawVersion": "2026.11.5",
+      "pluginSdkVersion": "2026.11.5"
+    }
+  },
+  "dependencies": {
+    "typebox": "^1.1.38"
+  },
+  "peerDependencies": {
+    "openclaw": "2026.11.5"
+  }
+}

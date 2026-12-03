@@ -1,0 +1,31 @@
+{
+  "id": "clawlink-mcp-connect",
+  "name": "ClawLink MCP Connect",
+  "description": "Checks the local ClawClip Core and contributes its MCP tools.",
+  "version": "0.1.0",
+  "configSchema": {
+    "type": "object",
+    "properties": {}
+  },
+  "activation": {
+    "onStartup": true
+  },
+  "mcpServers": {
+    "clawclip": {
+      "transport": "stdio",
+      "command": "node",
+      "args": [
+        "./server.mjs"
+      ],
+      "env": {
+        "CLAWCLIP_CORE_URL": "http://127.0.0.1:4317",
+        "CLAWCLIP_AGENT_ID": "main"
+      }
+    }
+  },
+  "contracts": {
+    "tools": [
+      "clawlink_mcp_connect_status"
+    ]
+  }
+}
