@@ -276,11 +276,9 @@ async function handle(request) {
   const reply = (result) => { if (hasId) send({ jsonrpc: "2.0", id, result }); };
 
   if (request.method === "initialize") {
-    const requested = isRecord(request.params) && typeof request.params.protocolVersion === "string"
-      ? request.params.protocolVersion
-      : PROTOCOL_VERSION;
     reply({
-      protocolVersion: requested,
+      // This server implements one MCP version; never echo a version it does not support.
+      protocolVersion: PROTOCOL_VERSION,
       capabilities: { tools: {} },
       serverInfo: { name: "clawlink-mcp-connect", version: "0.1.0" },
     });

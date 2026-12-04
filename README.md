@@ -39,6 +39,10 @@ The server implements MCP JSON-RPC over stdio with `initialize`, `ping`, `tools/
 
 The Core currently provides only agent task listing and proposal submission. This connector cannot create the requested company `Clowy's Projects` or register a CEO role; that requires a separately authorized Core data model/API and review workflow.
 
+## License
+
+This project is licensed under the MIT License; see [LICENSE](./LICENSE). The license grant applies to copies recipients obtain even though the GitHub work repository itself is private.
+
 ## Local verification
 
 ```sh
