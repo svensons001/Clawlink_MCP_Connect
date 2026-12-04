@@ -2,6 +2,7 @@
   "name": "clawlink-mcp-connect",
   "version": "0.1.0",
   "private": true,
+  "license": "MIT",
   "description": "OpenClaw MCP adapter for the local ClawClip Core task API",
   "type": "module",
   "files": [
