@@ -41,7 +41,7 @@ The Core currently provides only agent task listing and proposal submission. Thi
 
 ## License
 
-This project is licensed under the MIT License; see [LICENSE](./LICENSE). The license grant applies to copies recipients obtain even though the GitHub work repository itself is private.
+This project is licensed under the MIT License; see [LICENSE](./LICENSE). The license grant applies to copies recipients obtain regardless of repository visibility; access to the repository itself is governed separately.
 
 ## Local verification
 
