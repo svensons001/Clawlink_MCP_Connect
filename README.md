@@ -41,7 +41,9 @@ The Core currently provides only agent task listing and proposal submission. Thi
 
 ## License
 
-This project is licensed under the MIT License; see [LICENSE](./LICENSE). The license grant applies to copies recipients obtain regardless of repository visibility; access to the repository itself is governed separately.
+If this change is merged, the repository version from that merge onward will be licensed under the PolyForm Noncommercial License 1.0.0; see [LICENSE](./LICENSE). This is source-available, not an OSI-approved Open Source license. Commercial use requires a separate paid commercial license; contact Sven Hotzkow at svensons001@gmail.com. PolyForm Noncommercial also permits use by the organization types listed in the license regardless of funding source; see the license for exact scope.
+
+Earlier revisions retain any rights granted under their then-applicable license. This change does not revoke rights already granted; versions previously offered under MIT remain under their existing MIT grants.
 
 ## Local verification
 
