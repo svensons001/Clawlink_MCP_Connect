@@ -1,5 +1,3 @@
-Source: Web Fetch
----
 # ClawLink MCP Connect
 
 A small OpenClaw plugin that contributes a health-check tool and a stdio MCP server for the local ClawClip Core. It uses the Core's existing agent API; it does not add a new Core API or grant reviewer privileges.
@@ -53,4 +51,4 @@ node --check server.mjs
 node --check index.mjs
 openclaw plugins validate --root . --entry ./index.mjs
 ```
-<<<END_EXTERNAL_UNTRUSTED_CONTENT id="5169af5fcc64214c"
+<<<END_EXTERNAL_UNTRUSTED_CONTENT id="5169af5fcc64214c">>>
