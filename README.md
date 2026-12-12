@@ -1,3 +1,5 @@
+Source: Web Fetch
+---
 # ClawLink MCP Connect
 
 A small OpenClaw plugin that contributes a health-check tool and a stdio MCP server for the local ClawClip Core. It uses the Core's existing agent API; it does not add a new Core API or grant reviewer privileges.
@@ -41,10 +43,9 @@ The Core currently provides only agent task listing and proposal submission. Thi
 
 ## License
 
-If this change is merged, the repository version from that merge onward will be licensed under the PolyForm Noncommercial License 1.0.0; see [LICENSE](./LICENSE). This is source-available, not an OSI-approved Open Source license. Commercial use requires a separate paid commercial license; contact Sven Hotzkow at svensons001@gmail.com. PolyForm Noncommercial also permits use by the organization types listed in the license regardless of funding source; see the license for exact scope.
+This repository version is licensed under the MIT License; see [LICENSE](./LICENSE).
 
-Earlier revisions retain any rights granted under their then-applicable license. This change does not revoke rights already granted; versions previously offered under MIT remain under their existing MIT grants.
-
+Earlier revisions remain subject to the licenses under which they were offered. This change does not revoke rights already granted.
 ## Local verification
 
 ```sh
@@ -52,3 +53,4 @@ node --check server.mjs
 node --check index.mjs
 openclaw plugins validate --root . --entry ./index.mjs
 ```
+<<<END_EXTERNAL_UNTRUSTED_CONTENT id="5169af5fcc64214c"
